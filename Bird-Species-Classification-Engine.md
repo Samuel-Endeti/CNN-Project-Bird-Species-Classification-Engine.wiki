@@ -21,11 +21,17 @@ Default Login Credentials
 Admin Account:
 
 Username: admin
+
 Password: admin123
+
+
 Standard User Account:
 
 Username: user
+
 Password: user123
+
+
 How to Run Locally
 
 Clone the repository:
