@@ -22,12 +22,14 @@ Default Login Credentials
 Admin Account:
 
 Username: admin
+
 Password: admin123
 
 
 Standard User Account:
 
 Username: user
+
 Password: user123
 
 
