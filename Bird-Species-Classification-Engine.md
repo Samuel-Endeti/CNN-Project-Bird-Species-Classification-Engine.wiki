@@ -35,8 +35,13 @@ Password: user123
 How to Run Locally
 
 Clone the repository:
+
 Install the required dependencies:
+
 Run the Streamlit application:
+
 git clone https://github.com/Samuel-Endeti/Git-Hub.git
+
 pip install -r requirements.txt
+
 streamlit run app.py
